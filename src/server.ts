@@ -14,7 +14,7 @@ const createUserIntoDB = async (payload:any ) => { //IUser
   INSERT INTO users (name,email,password,age) VALUES
   ($1,$2,$3,$4) RETURNING * 
     `,
-    [name, email, hashPassword, age],
+    [name, email, password, age], // hashPassword
   );
   // console.log(result); 
   delete result.rows[0].password;
