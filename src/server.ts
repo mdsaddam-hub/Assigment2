@@ -1,13 +1,13 @@
-import { pool } from "../../db";
+import { pool } from "./db/index.js";
 //import type { IUser } from "./user.interface";
 //import bcrypt from "bcryptjs";
 const createUserIntoDB = async (payload:any ) => { //IUser
-  //   console.log(req.body);
+ //   console.log(req.body);
   const { name, email, password, age } = payload;
-  //   console.log(password);
+    console.log(password);
 
-  //const hashPassword = await bcrypt.hash(password, 10); me comment 
-  // console.log(hashPassword);
+ // const hashPassword = awaitbcrypt.hash(password, 10); me comment 
+  //console.log(hashPassword);
 
   const result = await pool.query(
     `
@@ -68,9 +68,10 @@ const deleteUserFromDB = async (id: string) => {
 };
 
 export const userService = {
-  createUserIntoDB,
+ createUserIntoDB,
   getAllUsersFromDB,
   getSingleUserFromDB,
   updateUserFromDB,
   deleteUserFromDB,
 };
+
