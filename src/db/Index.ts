@@ -8,6 +8,7 @@ export const pool = new Pool({
 // console.log(pool);
 
 export const initDB = async () => {
+  
   try {
     await pool.query(`
     CREATE TABLE IF NOT EXISTS users (
@@ -23,7 +24,7 @@ export const initDB = async () => {
       `);
 
     await pool.query(`
-    CREATE TABLE IF NOT EXISTS  events (
+    CREATE TABLE IF NOT EXISTS events (
     id SERIAL PRIMARY KEY,
     title VARCHAR(255)      NOT NULL,
     description TEXT        NOT NULL,
@@ -45,7 +46,7 @@ export const initDB = async () => {
       `);
 
    await pool.query(`
-    CREATE TABLE bookings (
+    CREATE TABLE IF NOT EXISTS bookings (
     id SERIAL PRIMARY KEY,
     event_id    INTEGER         NOT NULL REFERENCES events(id)   ON DELETE RESTRICT,
     attendee_id INTEGER         NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
