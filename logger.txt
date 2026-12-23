@@ -112,3 +112,227 @@ Method: GET | URL: /api/v1/auth/login | Time: 1797777759059
 Method: GET | URL: /api/v1/auth/refresh-token | Time: 1797781552067
 
 Method: GET | URL: /api/v1/auth/login | Time: 1797783346958
+
+Method: GET | URL: /api/v1/users | Time: 1797863773005
+
+Method: POST | URL: /api/v1/events | Time: 1797875092725
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797875103753
+
+Method: POST | URL: /api/v1/events | Time: 1797875111000
+
+Method: GET | URL: /api/v1/users | Time: 1797875123189
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797875200568
+
+Method: POST | URL: /api/v1/events | Time: 1797875216196
+
+Method: GET | URL: /api/v1/users | Time: 1797875539411
+
+Method: POST | URL: /api/v1/events | Time: 1797875551718
+
+Method: POST | URL: /api/v1/events | Time: 1797875557594
+
+Method: POST | URL: /api/v1/events | Time: 1797875802744
+
+Method: POST | URL: /api/v1/events | Time: 1797875963091
+
+Method: POST | URL: /api/v1/events | Time: 1797876075456
+
+Method: POST | URL: /api/v1/events | Time: 1797876334861
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797876488735
+
+Method: GET | URL: /api/v1/users | Time: 1797876511712
+
+Method: POST | URL: /api/v1/events | Time: 1797876528715
+
+Method: POST | URL: /api/v1/events | Time: 1797876804741
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797876843800
+
+Method: GET | URL: /api/v1/users | Time: 1797876869307
+
+Method: POST | URL: /api/v1/events | Time: 1797876890319
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797877122857
+
+Method: GET | URL: /api/v1/users | Time: 1797877159120
+
+Method: POST | URL: /api/v1/events | Time: 1797877371555
+
+Method: POST | URL: /api/v1/events | Time: 1797877446001
+
+Method: POST | URL: /api/v1/events | Time: 1797877499902
+
+Method: POST | URL: /api/v1/events | Time: 1797877543707
+
+Method: POST | URL: /api/v1/events | Time: 1797878328711
+
+Method: POST | URL: /api/v1/events | Time: 1797878370278
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797878497532
+
+Method: GET | URL: /api/v1/users | Time: 1797878517429
+
+Method: POST | URL: /api/v1/events | Time: 1797878537080
+
+Method: POST | URL: /api/v1/events | Time: 1797878704900
+
+Method: POST | URL: /api/v1/events | Time: 1797879384047
+
+Method: POST | URL: /api/v1/events | Time: 1797879597877
+
+Method: POST | URL: /api/v1/events | Time: 1797879653312
+
+Method: POST | URL: /api/v1/events | Time: 1797879814391
+
+Method: POST | URL: /api/v1/events | Time: 1797879949840
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797880200004
+
+Method: GET | URL: /api/v1/users | Time: 1797880243813
+
+Method: GET | URL: /api/v1/users | Time: 1797880494459
+
+Method: GET | URL: /api/v1/users | Time: 1797881124811
+
+Method: GET | URL: /api/v1/users | Time: 1797881195740
+
+Method: GET | URL: /api/v1/users | Time: 1797881230675
+
+Method: GET | URL: /api/v1/users | Time: 1797881269348
+
+Method: GET | URL: /api/v1/users | Time: 1797881304709
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797881690933
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797882148815
+
+Method: POST | URL: /api/v1/events | Time: 1797882671656
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797883295168
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797883518390
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797883587891
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797883605301
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951053431
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951107362
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951234862
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951362163
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951485812
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951502261
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951662022
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951710703
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797951922175
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797952046187
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797952063411
+
+Method: POST | URL: /api/v1/events | Time: 1797959130106
+
+Method: POST | URL: /api/v1/events | Time: 1797959334580
+
+Method: POST | URL: /api/v1/events | Time: 1797959472839
+
+Method: POST | URL: /api/v1/events | Time: 1797959530638
+
+Method: POST | URL: /api/v1/events | Time: 1797960364836
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797960448956
+
+Method: POST | URL: /api/v1/events | Time: 1797960468583
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1797960774269
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797960800015
+
+Method: POST | URL: /api/v1/events | Time: 1797960857781
+
+Method: GET | URL: /api/v1/auth/login | Time: 1797960937374
+
+Method: GET | URL: /api/v1/events | Time: 1797961447914
+
+Method: GET | URL: /api/v1/events?search=TypeScript | Time: 1797961484016
+
+Method: GET | URL: /api/v1/events/1 | Time: 1797963822309
+
+Method: GET | URL: /api/v1/events/2 | Time: 1797963834070
+
+Method: GET | URL: /api/v1/events/1 | Time: 1797963867777
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798037175292
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798037197747
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798037237609
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798037270720
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798037410932
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798038597204
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798038613745
+
+Method: POST | URL: /api/v1/auth/signup | Time: 1798038638210
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798043288384
+
+Method: PATCH | URL: /api/v1/events/1 | Time: 1798043497582
+
+Method: PATCH | URL: /api/v1/events/1 | Time: 1798043514010
+
+Method: GET | URL: /api/v1/events/1 | Time: 1798045975323
+
+Method: DELETE | URL: /api/v1/events/1 | Time: 1798045987866
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798046244350
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798048023795
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048143153
+
+Method: POST | URL: /api/v1/events | Time: 1798048163509
+
+Method: POST | URL: /api/v1/events | Time: 1798048181459
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048223845
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048234122
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798048333530
+
+Method: GET | URL: /api/v1/auth/login | Time: 1798048345483
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048380329
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048699124
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048709352
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048720480
+
+Method: POST | URL: /api/v1/bookings | Time: 1798048784597
+
+Method: POST | URL: /api/v1/bookings | Time: 1798049122984
+
+Method: POST | URL: /api/v1/bookings | Time: 1798049205690
+
+Method: POST | URL: /api/v1/bookings | Time: 1798049612395
+
+Method: POST | URL: /api/v1/bookings | Time: 1798049672219
+
+Method: GET | URL: /api/v1/bookings | Time: 1798049708681

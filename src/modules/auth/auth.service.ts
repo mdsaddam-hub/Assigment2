@@ -2,6 +2,22 @@ import bcrypt from "bcryptjs";
 import jwt, { type JwtPayload } from "jsonwebtoken";
 import { pool } from "../../db/index.js";
 import config from "../../config/index.js";
+import type { ICreateUser } from "./auth.type.js";
+
+const createUserIntoDB = async (payload:ICreateUser) => {
+  const { name, email, password, role } = payload;
+  const hashPassword = await bcrypt.hash(password, 10);
+  const result = await pool.query(
+    `
+  INSERT INTO users (name,email,password,role) VALUES
+  ($1,$2,$3,$4) RETURNING * 
+    `,
+    [name, email, hashPassword, role],
+  );
+ 
+  delete result.rows[0].password;
+  return result;
+};
 
 const loginUserIntoDB = async (payload: {
   email: string;
@@ -45,7 +61,7 @@ const loginUserIntoDB = async (payload: {
   });
 
    const RefreshToken = jwt.sign(jwtPayload, config.jwt_refresh_secret, {
-    expiresIn: "1d",
+    expiresIn: "7d",
   });
 
 
@@ -81,13 +97,11 @@ const generateAccessToken = async (token : string)=>{
     expiresIn: "1h",
   });
 return { accesToken:Token};
-
-
-
 };
 
-
 export const authService = {
+  createUserIntoDB,
   loginUserIntoDB,
   generateAccessToken,
+
 };
