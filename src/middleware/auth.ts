@@ -8,8 +8,6 @@ import type { Role } from "../index.js";
     return async (req :Request,res :Response,next :NextFunction)=>{
      try{
        // console.log(req.headers.authorization);
-       //const token = req.headers.authorization ;
-
  const authHeader = req.headers.authorization;
 
  const token = authHeader?.split(" ")[1];
@@ -48,7 +46,6 @@ import type { Role } from "../index.js";
 
      }
     catch (error) {
-        // console.log(error);
   return res.status(401).json({
     success: false,
     message: "Authentication failed",

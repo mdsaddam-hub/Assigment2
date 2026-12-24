@@ -1,12 +1,13 @@
 import { Router } from "express";
 import { bookingController } from "./booking.controller.js";
 import auth from "../../middleware/auth.js";
+import { User_Role } from "../../index.js";
 
 const router = Router();
 
-// POST /api/v1/bookings
-router.post(  "/",auth("attendee", "organizer"),bookingController.createBooking,);
-router.get("/",auth("attendee", "organizer"),bookingController.getUserBookings,);
+router.post(  "/",auth(User_Role.organizer,User_Role.attendee),bookingController.createBooking,);
+router.get("/",auth(User_Role.attendee, User_Role.organizer),bookingController.getUserBookings,);
+router.patch("/:id/cancel",auth(User_Role.attendee, User_Role.organizer),bookingController.cancelBooking,);
 
 
 export const bookingRoute = router;

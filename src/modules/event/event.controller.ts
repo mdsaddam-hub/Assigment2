@@ -35,8 +35,8 @@ const createEvent = async (req: Request, res: Response) => {
       });
     }
 
-    // Organizer ID from JWT
-    const organizerId = req.user!.id;
+    
+   const organizerId = req.user!.id;
 
     const result = await eventService.createEventIntoDB(
       req.body,
@@ -57,8 +57,6 @@ const createEvent = async (req: Request, res: Response) => {
   }
 };
 
-
-//---------------------------------------
 
 const getAllEvents = async (req: Request, res: Response) => {
   try {
@@ -86,13 +84,11 @@ const getAllEvents = async (req: Request, res: Response) => {
     });
   }
 };
-///
 
 const getSingleEvent = async (req: Request, res: Response) => {
   try {
     const id = Number(req.params.id);
 
-    // Invalid ID validation
     if (!Number.isInteger(id) || id <= 0) {
       return res.status(400).json({
         success: false,
@@ -102,7 +98,6 @@ const getSingleEvent = async (req: Request, res: Response) => {
 
     const result = await eventService.getSingleEventFromDB(id);
 
-    // Event not found
     if (result.rows.length === 0) {
       return res.status(404).json({
         success: false,
@@ -124,7 +119,6 @@ const getSingleEvent = async (req: Request, res: Response) => {
   }
 };
 
-// 6
 const updateEvent = async (req: Request, res: Response) => {
   try {
     const id = Number(req.params.id);
@@ -171,7 +165,6 @@ const updateEvent = async (req: Request, res: Response) => {
       });
     }
 
-    // Validate string fields
     const stringFields = [
       "title",
       "description",
@@ -192,7 +185,6 @@ const updateEvent = async (req: Request, res: Response) => {
       }
     }
 
-    // Validate date
     if (
       payload.date !== undefined &&
       (typeof payload.date !== "string" ||
@@ -204,7 +196,6 @@ const updateEvent = async (req: Request, res: Response) => {
       });
     }
 
-    // Validate total seats
     if (
       payload.total_seats !== undefined &&
       (!Number.isInteger(payload.total_seats) ||
@@ -216,7 +207,6 @@ const updateEvent = async (req: Request, res: Response) => {
       });
     }
 
-    // Validate price
     if (
       payload.price !== undefined &&
       (typeof payload.price !== "number" ||
@@ -272,14 +262,10 @@ const updateEvent = async (req: Request, res: Response) => {
   }
 };
 
-
-// 7
-
 const deleteEvent = async (req: Request, res: Response) => {
   try {
     const id = Number(req.params.id);
 
-    // Validate ID
     if (!Number.isInteger(id) || id <= 0) {
       return res.status(400).json({
         success: false,
@@ -328,7 +314,6 @@ const deleteEvent = async (req: Request, res: Response) => {
     });
   }
 };
-
 
 export const eventController = {
   createEvent,

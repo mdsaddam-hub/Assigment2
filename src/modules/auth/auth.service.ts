@@ -32,7 +32,6 @@ const loginUserIntoDB = async (payload: {
         `,
     [email],
   );
-   //  console.log(user.rows[0]);
      
   if (user.rowCount === 0) {
      const error = new Error("Invalid email or password");

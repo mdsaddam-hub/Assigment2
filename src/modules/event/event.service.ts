@@ -14,7 +14,7 @@ const createEventIntoDB = async (payload: IEvent,organizerId: number) => {
   return result;
 };
 
-//-------------------------------------------
+
 const getAllEventsFromDB = async (search?: string) => {
   let result;
 
@@ -42,8 +42,6 @@ const getAllEventsFromDB = async (search?: string) => {
   return result;
 };
 
-// 5
-
 const getSingleEventFromDB = async (id: number) => {
   const result = await pool.query(
     `
@@ -64,7 +62,7 @@ const getSingleEventFromDB = async (id: number) => {
   return result;
 };
 
-///   6
+
 const updateEventIntoDB = async (
   id: number,
   organizerId: number,
@@ -75,7 +73,7 @@ const updateEventIntoDB = async (
   try {
     await client.query("BEGIN");
 
-    // Find event
+  
     const eventResult = await client.query(
       `SELECT * FROM events WHERE id = $1 FOR UPDATE`,
       [id]
@@ -88,7 +86,7 @@ const updateEventIntoDB = async (
 
     const event = eventResult.rows[0];
 
-    // Check ownership
+    
     if (Number(event.organizer_id) !== Number(organizerId)) {
       await client.query("ROLLBACK");
       return { status: "forbidden" };
@@ -107,7 +105,7 @@ const updateEventIntoDB = async (
     const updates: string[] = [];
     const values: any[] = [];
 
-    // Dynamic update
+    
     for (const field of allowedFields) {
       if (payload[field] !== undefined) {
         values.push(payload[field]);
@@ -115,7 +113,7 @@ const updateEventIntoDB = async (
       }
     }
 
-    // Adjust available seats
+    
     if (payload.total_seats !== undefined) {
       const soldResult = await client.query(
         `
@@ -169,14 +167,14 @@ const updateEventIntoDB = async (
   }
 };
 
-// 7 
+
 const deleteEventFromDB = async (id: number, organizerId: number) => {
   const client = await pool.connect();
 
   try {
     await client.query("BEGIN");
 
-    // Find event
+    
     const eventResult = await client.query(
       `SELECT * FROM events WHERE id = $1 FOR UPDATE`,
       [id]
@@ -189,13 +187,12 @@ const deleteEventFromDB = async (id: number, organizerId: number) => {
 
     const event = eventResult.rows[0];
 
-    // Check ownership
     if (Number(event.organizer_id) !== Number(organizerId)) {
       await client.query("ROLLBACK");
       return { status: "forbidden" };
     }
 
-    // Check confirmed bookings
+
     const bookingResult = await client.query(
       `
       SELECT id
@@ -212,7 +209,6 @@ const deleteEventFromDB = async (id: number, organizerId: number) => {
       return { status: "has_confirmed_bookings" };
     }
 
-    // Delete event
     await client.query(
       `DELETE FROM events WHERE id = $1`,
       [id]
